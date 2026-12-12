@@ -1,0 +1,772 @@
+@import url('https://fonts.googleapis.com/css2?family=Jaro:opsz@6..72&display=swap');
+
+html, body {
+    overflow-x: clip;
+    width: 100%;
+    margin: 0;
+    padding: 0;
+}
+
+body{
+    margin: 0px;
+    padding: 0px;
+    background-color: #edf1f7;
+}
+
+.header_main{
+    position: sticky;
+    top: 0;
+    background-color: #1c1818;
+    display: flex;
+    align-items: center;
+    width: 100vw;
+    z-index: 100;
+}
+
+.header_img{
+    margin: 0px 0px 0px 10px;
+    width: 9vw;
+}
+
+.header_main h2{
+    font-family: 'Jaro';
+    font-weight: 400;
+    font-size: 4vw;
+    color: #FFFFFF;
+    margin: 0px 2vw;
+    padding: 0px;
+}
+
+.nav-list{
+    width: 50vw;
+    display: flex;
+    justify-content: space-between;
+    list-style-type: none; /* Quita los puntos */
+    padding-left: 0;       /* Opcional: quita la sangría izquierda por defecto */
+}
+
+.nav-list a{
+    text-decoration: none;
+    color: white;
+    border: solid, 2px, #edf1f7;
+    border-radius: 15px;
+    display: flex;
+    align-items: center;
+    font-family: 'Jomolhari';
+    font-weight: 400;
+    font-size: 2vw;
+    padding: 7px;
+}
+
+.nav-list a:hover{
+    border-color: #9C3017;
+    color:#9C3017;
+    transform:scale(1.05);
+    transition-duration: 50ms;
+}
+
+.header_a img{
+    width: 3vw;
+}
+
+
+/* MAIN (Home) */
+
+/*Banner*/
+.banner{
+    background-image: url("Images/photos/Home/LaBiblia.png");
+    background-repeat: no-repeat;
+    height: 35vw;
+    background-size: cover;
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    align-items: center;
+    margin-bottom: 2.2vw;
+}
+
+.banner h1, .banner h2{
+    margin: 0;
+    padding: 0;
+    text-align: center;
+    color: white;
+}
+
+.banner h1{
+    font-family: 'Yaldevi Colombo SemiBold';
+    font-weight: 600;
+    font-size: 7.5vw;
+    margin-bottom: 1vw;
+}
+
+.banner h2{
+    font-family: 'Jomolhari';
+    font-weight: 400;
+    font-size: 4.4vw;
+    line-height: 5.1vw;
+    color: #FFFFFF;
+}
+
+
+/* Logo (Home) */
+
+.main_section_Logo{
+    display: flex;
+    justify-content: center;
+}
+
+#logo{
+    width: 24vw;
+}
+
+/*PRESENTACIÓN (Home)*/
+
+.main_section_Presentation h2{
+    font-family: 'PT Sans';
+    font-weight: 700;
+    font-size: 36px;
+    color: #9C3017;
+    text-align: center;
+}
+
+.main_section_Presentation p{
+    line-height: 2;
+    /* Un sitio diseñado para abarcar y explicar temas de la Fe, la vida diaria en el Espíritu, y resolver dudas a través de la Palabra eficaz y verdadera de nuestro Señor Jesucristo. */
+    font-family: 'Jomolhari';
+    font-weight: 400;
+    font-size: 24px;
+    text-align: center;
+    color: #212121;
+}
+
+
+/*Botones de llamada de acción*/
+.botones{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    margin-bottom: 8vw;
+}
+
+.btn-principal{
+    font-size: 30px;
+    text-decoration: none;
+    border: 2px, solid, #9C3017;
+    border-radius: 15px;
+    padding: 7px;
+    color: #1c1818
+}
+
+.btn-principal:hover{
+    transition-duration: 50ms;
+    transform:scale(1.06);
+    text-decoration: underline;
+    color:#9C3017;
+}
+
+/*Benefits (Home)*/
+
+.main_section_Benefits h2{
+    font-family: 'PT Sans';
+    font-weight: 700;
+    font-size: clamp(32px, 3vw, 42px);
+    color: #9C3017;
+    margin-left: 1vw;
+}
+
+.benefits_div{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    grid-template-rows: 1fr 1fr;
+    gap: 1vw;
+    margin-bottom: 30px;
+}
+
+.benefits_article{
+    display: flex;
+    background-color: #d7cecc;
+    border-radius: 50px;
+}
+
+.benefits_article h3{
+    font-family: 'PT Sans';
+    font-weight: 700;
+    font-size: 32px;
+    color: #362929;
+}
+
+.benefits_article p{
+    font-family: 'Jomolhari';
+    font-weight: 400;
+    font-size: clamp(20px, 1.9vw, 32px);
+    line-height: clamp(20px, 3vw, 42px);
+    color: #212121;
+}
+
+.benefits_img{
+    width: 22vw;
+    min-height: 500px;
+}
+
+.benefits_img_d{
+    height: 34.2vw;
+}
+
+/*FOOTER*/
+footer{
+    display: flex;
+    justify-content: space-around;
+    background-color: #C77B69;
+    align-items: center;
+    border: 2px solid #212121;
+}
+
+footer p{
+    font-size: clamp(20px, 2.5vw, 30px);
+    color: #212121;
+    border: solid 2px #212121;
+    border-radius: 18px;
+}
+
+
+/*CATALAGO DE ARTICULOS Y VIDEOS*/
+/*catalogo con miniaturas*/
+.articulos, .videos{
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    align-items: center;
+    margin-bottom: 100px;
+}
+
+.videos .catalogo{
+    background-color: #ffd5ae;
+}
+
+.articulos > h1, .videos > h1{
+    font-size: 80px;
+    color: #9C3017;
+    text-align: center;
+    margin-bottom: 100px;
+    text-decoration: underline;
+}
+
+.catalogo{
+    display: flex;
+    justify-content: space-evenly;
+    flex-wrap: wrap;
+    row-gap: 50px;
+    margin: 0px;
+    background-color: #F7CEC8;
+    border-radius: 40px;
+    padding: 30px 0px;
+}
+
+.post{
+    display: flex;
+    justify-content: center;
+}
+
+.post_img{
+    width: 412px;
+    height: 232px;
+}
+
+.post h2, .post p{
+    width: 412px;
+}
+
+.post h2{
+    font-size: 27px;
+    text-align: center;
+    color: #1c1818
+}
+
+.post p{
+    font-size: 20px;
+    color: #212121
+}
+
+.enlace_articulo{
+    text-decoration: none;
+    color: #212121
+}
+
+.post:hover{
+    transform:scale(1.2);
+    transition-duration: 70ms;
+
+}
+
+/*ARTICULOS*/
+
+/*Articulos*/
+
+.body{
+    margin: 0px 30px;
+}
+
+.presentation h1{
+    color:#9C3017;
+    font-size: 65px;
+    text-align: center;
+}
+
+.presentation > p{
+    font-size: 28px;
+    color: #212121;
+}
+
+.parrafo{
+    font-size: 28px;
+    color: #212121;
+    margin-bottom: 20px;
+}
+
+.verse{
+    font-size: 26.5px;
+    color: #212121;
+    font-style: italic;
+    margin-bottom: 20px;
+}
+
+.content h2{
+    color:#362929;
+    font-size: 40px;
+    margin-top: 20px;
+    margin-bottom: 18px;
+    margin-top: 30px;
+}
+
+.content h3{
+    margin-bottom: 10px;
+    font-size: 30px;
+    color:#362929;
+    margin-top: 14px;
+}
+
+.topic{
+    margin: 60px 0px
+}
+
+.recurso{
+    display: flex;
+    justify-content: center;
+}
+
+.recurso img{
+    margin: 30px 0px;
+    width: 90vw;
+    height: 40vwpx;
+}
+
+.reflexion{
+    display: flex;
+    justify-content: space-between;
+    margin: 0px 20px;
+    gap: 20px
+
+}
+
+.verse_memorizar h2, .preguntas h2{
+    font-size: 26px;
+}
+
+.preguntas, .verse_memorizar{
+    width: 700px;
+}
+
+.preguntas li, .verse_memorizar p{
+    font-size: 24px;
+}
+
+.preguntas li{
+    margin-bottom: 15px   
+}
+
+.message{
+    margin: 50px 30px
+}
+
+.message p{
+    font-size: 25px
+}
+
+
+/*VIDEOS*/
+/*videos*/
+.content_video{
+    display: flex;
+    flex-direction: column;
+    width: 150%;
+    margin: 0px;
+    padding: 0px;
+}
+
+.content_video h1{
+    font-size: clamp(30px, 5vw, 5vw);
+    color: #9C3017;
+    width: 64%;
+}
+
+.iframe_videos{
+    width: 100%;
+    height: 100%;
+    margin: 0px 0px 0px 7%;
+    width: 80vw;
+    height: 40vw;
+}
+
+.description_video{
+    margin: 0px 10px 40px 20px;
+}
+
+.description_video h2{
+    color: #9C3017;
+    font-size: 30px;
+    text-align: left;
+}
+
+.description_video p{
+    color: #1c1818;
+    line-height: 30px;
+}
+
+
+@media (min-width: 320px) and (max-width: 700px){
+    .burger-menu{
+        display: block;
+        position: relative;
+        width: 30px;
+        height: 30px;
+        left: 9vw;
+        transition: 0.3s ease;
+    }
+
+    .burger-menu:hover{
+        cursor: pointer;
+    }
+
+    .burger-menu::before, .burger-menu::after{
+        content: "";
+        background: #fff;
+        position: absolute;
+        width: 100%;
+        height: 2px;
+        transition: 0.3s ease;
+    }
+
+    .burger-menu::before{
+        top: 0;
+    }
+
+    .burger-menu span{
+        background: #fff;    
+        position: absolute;
+        width: 100%;
+        top: 14px;
+        height: 2px;
+    }
+
+    .burger-menu::after{
+        bottom: 0;
+    }
+
+    
+    /*Header nav*/
+    .header_nav{
+        position: fixed;
+        top: 0;
+        right: 0;
+        width: 50vw;
+        height: 100vh;
+        background: #1c1818;
+        padding: 20px 10px;
+        transform: translateX(100%);
+        transition: 0.3s ease;
+        border: 1px solid #9C3017;
+    }
+
+    .nav-list{
+        margin-top: 90px;
+        flex-direction: column;
+        text-align: right;
+        gap: 20px;
+    }
+
+    .nav-list a{
+        font-size: 5vw;
+    }
+
+    .header_a img{
+        width: 7vw;
+    }
+
+/*Active*/
+    .burger-menu.active{
+        z-index: 200;
+        transform: translateX(-34vw);
+        transition: 0.3s ease;
+    }
+
+    .burger-menu.active::before{
+        transform: rotate(45deg);
+        top: 14px;
+        transition: 0.3s ease;
+    }
+
+    .burger-menu.active::after{
+        transform: rotate(-45deg);
+        bottom: 14px;
+        transition: 0.3s ease;
+    }
+
+    .burger-menu.active span{
+        transform: scale(0);
+        transition: 0.3s ease;
+    }
+
+    .header_nav.active{
+        transform: translate(0%);
+        transition: 0.3s ease;
+    }
+
+    /*FOOTER*/
+
+    footer{
+        display: flex;
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    footer p{
+        font-size: clamp(15px, 3vw, 20px);
+        margin-left: 8px;
+    }
+
+
+    /*HOME*/
+
+    /*Detalles del header*/
+        /*Logo*/
+    .header_img{
+        width: 20vw;
+    }
+        /*Título*/
+    .header_main h2{
+        font-size: 7vw;
+    }
+
+
+    /*Detalles del banner (Home)*/
+    .banner{
+        height: 240px;
+    }
+
+    .banner h1{
+        font-size: 44px;
+    }
+
+    .banner h2{
+        font-size: 35px;
+    }
+
+
+    /* Logo de presentación (Home) */
+    #logo{
+    width:37vw
+    }
+
+    /*Detalles del Benefits (Home)*/
+    .benefits_div{
+        display: flex;
+        justify-content: center;
+        flex-wrap: wrap;;
+        gap: 40px;
+        margin-bottom: 20px;
+    }
+
+    .benefits_article{
+        flex-direction: column;
+        align-items: center;
+        width: 80vw;
+        border-radius: 20px;
+    }
+
+    .benefits_article h3{
+        font-size: clamp(28px, 2vw, 32px );
+        margin: 0px 10px;
+        margin-bottom: 20px;
+        text-align: center;
+    }
+
+    .benefits_article p{
+        font-size: clamp (18px, 1.9vw, 20px);
+        margin: 0 10px;
+        margin-bottom: 20px;
+    }
+
+    .benefits_img{
+        width: 80vw;
+        height: 70vw;
+        min-width: 200px;
+        min-height: 240px;
+        max-width: 360px;
+        max-height: 400px;
+        margin: 0px 0px;
+    }
+
+    /*Botones <de llamada a la acción> (Home)*/
+    .btn-principal{
+    font-size: clamp(25px, 5vw, 30px);
+    text-decoration: none;
+    border: 2px, solid, #9C3017;
+    border-radius: 15px;
+    padding: 7px;
+    color: #1c1818
+    }
+
+
+    /*Detalles de los artículos*/
+    .body{
+    margin: 0px 8px;
+    }
+
+    .presentation h1{
+        color:#9C3017;
+        font-size: 32px;
+        text-align: center;
+    }
+
+    .presentation > p{
+        font-size: 20px;
+        color: #212121;
+    }
+
+    .parrafo{
+        font-size: 20px;
+        color: #212121;
+        margin-bottom: 0px;
+    }
+
+    .verse{
+        font-size: 18.5px;
+        color: #212121;
+        font-style: italic;
+        margin-bottom: 20px;
+    }
+
+    .content h2{
+        color:#362929;
+        font-size: 30px;
+        margin-top: 20px;
+        margin-bottom: 18px;
+        margin-top: 30px;
+    }
+
+    .content h3{
+        margin-bottom: 10px;
+        font-size: 30px;
+        color:#362929;
+        margin-top: 14px;
+    }
+
+    .topic{
+        margin: 40px 0px;
+    }
+
+    .recurso{
+        display: flex;
+        justify-content: center;
+    }
+
+    .recurso img{
+        margin: 10px 0px;
+        width: 90vw;
+    }
+
+    .reflexion{
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        margin: 0px;
+        margin-left: 7px;
+    }
+
+    .verse_memorizar{
+        width: 90vw;
+    }
+
+    .preguntas{
+        width: 90vw;
+    }
+
+    .verse_memorizar h2, .preguntas h2{
+        font-size: 26px;
+    }
+
+    .preguntas li, .verse_memorizar p{
+        font-size: 18.5px;
+    }
+
+    .message{
+        margin: 0px 0px 0px 10px;
+    }
+
+    .message p{
+        font-size: 20px;
+    }
+
+
+    /*Detalles de videos*/
+    .content_video h1{
+        font-size: 30px;
+        color: #9C3017;
+        width: 64%;
+}
+
+}
+
+
+/*Detalles del Catalogo de articulos*/
+@media (min-width: 320px) and (max-width: 515px){
+    
+    .articulos > h1, .videos > h1{
+        font-size: 58.5px;
+        margin: 10px 0px;
+    }
+
+    .enlace_articulo{
+        display: flex;
+        align-items: center;
+        flex-direction: column;
+    }
+
+    .post_img{
+        width: 90vw;
+        height: 55vw;
+        max-width: 357px;
+        min-width: 240px;
+        max-height: 232px;
+        min-height: 180px;
+    }
+
+    .post h2, .post p{
+        width: 300px;
+    }
+
+    .post h2{
+        font-size: 27px;
+        text-align: center;
+        color: #1c1818
+    }
+
+    .post p{
+        font-size: 20px;
+        color: #212121
+    }
+    .post:hover{
+    transform:scale(0.9);
+    transition-duration: 70ms;
+}
+}
